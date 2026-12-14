@@ -1,6 +1,6 @@
 # Prebunk Desk
 
-A lightweight, AI-assisted prebunking workflow tool for newsrooms, implementing the IMS concept note: signal monitoring, narrative clustering and threat scoring, prebunk brief generation, a template library, and a post-publication feedback loop.
+A lightweight, AI-assisted prebunking workflow tool for newsrooms, implementing: signal monitoring, narrative clustering and threat scoring, prebunk brief generation, a template library, and a post-publication feedback loop.
 
 ## Architecture
 
