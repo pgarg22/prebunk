@@ -1,0 +1,35 @@
+2026-07-17 10:46:14,316 | GET /api/clusters -> 200 (37ms)
+2026-07-17 10:46:16,592 | UI | button: opened events panel
+2026-07-17 10:46:16,610 | GET /api/events -> 200 (17ms)
+2026-07-17 10:54:52,390 | GET /api/clusters -> 200 (265ms)
+2026-07-17 11:05:09,782 | GET /api/clusters -> 200 (107ms)
+2026-07-17 11:10:33,276 | GET /api/clusters -> 200 (132ms)
+2026-07-17 11:12:54,332 | GET /api/clusters -> 200 (87ms)
+2026-07-17 11:12:57,987 | UI | button: opened discovery view
+2026-07-17 11:12:58,001 | GET /api/discovery/terms -> 200 (15ms)
+2026-07-17 11:13:07,244 | UI | button: opened events view
+2026-07-17 11:13:07,256 | GET /api/events -> 200 (17ms)
+2026-07-17 11:13:12,453 | UI | button: opened watchlist view
+2026-07-17 11:13:12,462 | GET /api/watchlist -> 200 (11ms)
+2026-07-17 11:13:14,569 | UI | button: opened actors view
+2026-07-17 11:13:14,604 | GET /api/actors/network -> 200 (38ms)
+2026-07-17 11:13:15,480 | GET /api/actors -> 200 (916ms)
+2026-07-17 11:13:42,620 | UI | button: opened watchlist view
+2026-07-17 11:13:42,627 | GET /api/watchlist -> 200 (8ms)
+2026-07-17 11:13:43,237 | UI | button: opened events view
+2026-07-17 11:13:43,244 | GET /api/events -> 200 (9ms)
+2026-07-17 11:13:47,124 | UI | button: opened discovery view
+2026-07-17 11:13:47,135 | GET /api/discovery/terms -> 200 (12ms)
+2026-07-17 11:13:50,549 | UI | button: opened board view
+2026-07-17 11:13:52,645 | UI | button: selected cluster 19: Fabricated Zelensky ultimatum: Ukraine threatens to expose N
+2026-07-17 11:13:52,681 | GET /api/clusters/19 -> 200 (31ms)
+2026-07-17 11:13:52,724 | GET /api/clusters/19/propagation -> 200 (25ms)
+2026-07-17 11:13:52,742 | GET /api/clusters/19/timeseries -> 200 (44ms)
+2026-07-17 11:13:54,318 | UI | button: selected cluster 7: Exaggerated or false product safety recall claims
+2026-07-17 11:13:54,342 | GET /api/clusters/7 -> 200 (21ms)
+2026-07-17 11:13:54,378 | GET /api/clusters/7/propagation -> 200 (19ms)
+2026-07-17 11:13:54,397 | GET /api/clusters/7/timeseries -> 200 (39ms)
+2026-07-17 11:14:01,613 | UI | button: selected cluster 2: Misrepresented Trump statements and actions amplified as dis
+2026-07-17 11:14:01,642 | GET /api/clusters/2 -> 200 (19ms)
+2026-07-17 11:14:01,678 | GET /api/clusters/2/propagation -> 200 (17ms)
+2026-07-17 11:14:01,696 | GET /api/clusters/2/timeseries -> 200 (37ms)
